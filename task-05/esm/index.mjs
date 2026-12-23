@@ -1,0 +1,1 @@
+import {getUserAge, getUserName, isAdult} from "./user.mjs";
