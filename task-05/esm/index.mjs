@@ -1,1 +1,1 @@
-import {getUserAge, getUserName, isAdult} from "./user.mjs";
+import { getUserAge, getUserName, isAdult } from "./user.mjs";
